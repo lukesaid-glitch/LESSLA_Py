@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<seiscomp xmlns="http://geofon.gfz-potsdam.de/ns/seiscomp3-schema/0.9" version="0.9">
+  <Inventory>
+    <sensor publicID="Sensor/20240825124750.075699.8" name="ML.HQIM.HHZ.2024.213.00.00.00" response="ResponsePAZ/20240825124750.075876.9">
+      <unit>M/S</unit>
+      <remark>{&quot;unit&quot;:&quot;Velocity in Meters Per Second&quot;}</remark>
+    </sensor>
+    <datalogger publicID="Datalogger/20240825124750.074227.6" name="ML.HQIM.HHZ.2024.213.00.00.00">
+      <gain>377000</gain>
+      <maxClockDrift>0</maxClockDrift>
+      <decimation sampleRateNumerator="100" sampleRateDenominator="1">
+        <digitalFilterChain>ResponseFIR/20240825124750.074627.7</digitalFilterChain>
+      </decimation>
+    </datalogger>
+    <responsePAZ publicID="ResponsePAZ/20240825124750.075876.9" name="ML.HQIM.HHZ.2024.213.00.00.00">
+      <type>A</type>
+      <gain>1500</gain>
+      <gainFrequency>5</gainFrequency>
+      <normalizationFactor>532389</normalizationFactor>
+      <normalizationFrequency>5</normalizationFrequency>
+      <numberOfZeros>2</numberOfZeros>
+      <numberOfPoles>4</numberOfPoles>
+      <zeros>(0,0) (0,0)</zeros>
+      <poles>(-0.0829832,0) (-0.0829832,0) (-949.61,0) (-949.61,0)</poles>
+    </responsePAZ>
+    <responseFIR publicID="ResponseFIR/20240825124750.074627.7" name="ML.HQIM..HHZ.2024.213.00.00.00.stage_5">
+      <gain>1</gain>
+      <decimationFactor>5</decimationFactor>
+      <delay>118.75</delay>
+      <correction>118.75</correction>
+      <numberOfCoefficients>80</numberOfCoefficients>
+      <symmetry>C</symmetry>
+      <coefficients>4.03246e-05 7.45328e-05 0.000123455 0.000170189 0.000197311 0.000185489 0.000119346 -5.7231e-06 -0.000177923 -0.000367326 -0.00052951 -0.000615008 -0.000583235 -0.000417284 -0.000134952 0.000208333 0.000527709 0.00072819 0.000731259 0.00050192 6.78318e-05 -0.000477149 -0.000989158 -0.00130892 -0.00130736 -0.000930017 -0.000226254 0.000648348 0.00146171 0.00196322 0.00195662 0.00136772 0.000285463 -0.00104039 -0.00225068 -0.00296907 -0.00291274 -0.00199058 -0.000357354 0.00159884 0.00334097 0.00432376 0.00415564 0.002736 0.000323431 -0.00249475 -0.00493494 -0.0062252 -0.00583614 -0.00366897 -0.000139409 0.00388023 0.00726123 0.00891936 0.00814025 0.00483705 -0.000343478 -0.00611567 -0.0108478 -0.0129927 -0.01155 -0.00643038 0.0013912 0.0100057 0.0169806 0.0199734 0.0174066 0.00902946 -0.00379497 -0.018183 -0.0302229 -0.0357833 -0.031469 -0.0155044 0.0116724 0.0472683 0.0865082 0.123467 0.152194 0.167894</coefficients>
+    </responseFIR>
+    <network publicID="Network/20240825124750.072834.2" code="ML">
+      <start>1980-01-01T00:00:00.0000Z</start>
+      <description>Unavailable</description>
+      <netClass>p</netClass>
+      <archive>SMRG</archive>
+      <restricted>false</restricted>
+      <shared>true</shared>
+      <station publicID="Station/20240825124750.073103.3" code="HQIM">
+        <start>2024-07-31T00:00:00.0000Z</start>
+        <description>Hagar Qim Temples</description>
+        <latitude>35.8277</latitude>
+        <longitude>14.4426</longitude>
+        <elevation>0</elevation>
+        <place>Hagar Qim Temples</place>
+        <affiliation>Unavailable</affiliation>
+        <archive>SMRG</archive>
+        <restricted>false</restricted>
+        <shared>true</shared>
+        <sensorLocation publicID="SensorLocation/20240825124750.073594.4" code="">
+          <start>2024-07-31T00:00:00.0000Z</start>
+          <latitude>35.8277</latitude>
+          <longitude>14.4426</longitude>
+          <elevation>0</elevation>
+          <stream code="HHZ" datalogger="Datalogger/20240825124750.074227.6" sensor="Sensor/20240825124750.075699.8">
+            <start>2024-07-31T00:00:00.0000Z</start>
+            <dataloggerSerialNumber>xxxx</dataloggerSerialNumber>
+            <dataloggerChannel>0</dataloggerChannel>
+            <sensorSerialNumber>yyyy</sensorSerialNumber>
+            <sensorChannel>0</sensorChannel>
+            <sampleRateNumerator>100</sampleRateNumerator>
+            <sampleRateDenominator>1</sampleRateDenominator>
+            <depth>0</depth>
+            <azimuth>0</azimuth>
+            <dip>0</dip>
+            <gain>566000000</gain>
+            <gainFrequency>5</gainFrequency>
+            <gainUnit>M/S</gainUnit>
+            <restricted>false</restricted>
+            <shared>true</shared>
+          </stream>
+        </sensorLocation>
+      </station>
+    </network>
+  </Inventory>
+</seiscomp>
